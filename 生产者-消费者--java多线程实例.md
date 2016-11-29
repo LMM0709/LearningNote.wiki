@@ -14,8 +14,8 @@
 针对这三个解决方案，防止死锁的两个点，一是消费者、生产者唤醒条件不能唯一，添加取出数据时要保证同步。
 public class Godown {
 	public static final int max_size = 100; //最大库存量 
-    public int curnum;     //当前库存量 
-    public static void main(String[] args) { 
+        public int curnum;     //当前库存量 
+        public static void main(String[] args) { 
         Godown godown = new Godown(30); 
         Consumer c1 = new Consumer(50, godown); 
         Consumer c2 = new Consumer(20, godown); 
@@ -38,7 +38,7 @@ public class Godown {
         p5.start(); 
         p6.start(); 
         p7.start(); 
-} 
+        } 
     Godown() { 
     } 
 
