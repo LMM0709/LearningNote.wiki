@@ -1,5 +1,6 @@
 大数加法问题
 //在字符串上模拟数字加法，解决大数问题
+
 	public static void print1ToMaxofNDigits(int n){
 		 if(n<0){
 			 return;
@@ -7,8 +8,7 @@
 		 char [] number= new char[n];
 		 for(int i=0;i<n;i++){
 			 number[i]='0';
-		 }
-		 
+		 }	 
 		 while(!increment(number)){
 			 printNumber(number);
 		 }
